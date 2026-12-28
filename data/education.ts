@@ -20,5 +20,7 @@ export const education: EducationEntry = {
     "Probability & Statistics",
     "Discrete Mathematics",
     "Calculus III",
+    "Conversation & Agentic AI (Graduate-Level, Spring 2027)",
+    "Linear Algebra (Spring 2027)",
   ],
 }
