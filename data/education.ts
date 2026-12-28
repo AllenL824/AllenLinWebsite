@@ -13,14 +13,14 @@ export const education: EducationEntry = {
   graduationYear: "Expected May 2028",
   coursework: [
     "Application of Neural Networks (Graduate-Level)",
+    "Conversation & Agentic AI (Graduate-Level, Spring 2027)",
     "Applied Machine Learning",
     "Analysis of Algorithms",
     "Data Structures & Algorithms",
+    "Linear Algebra (Spring 2027)",
     "Intermediate Statistical Methods",
     "Probability & Statistics",
     "Discrete Mathematics",
     "Calculus III",
-    "Conversation & Agentic AI (Graduate-Level, Spring 2027)",
-    "Linear Algebra (Spring 2027)",
   ],
 }
