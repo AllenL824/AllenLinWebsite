@@ -1,9 +1,15 @@
+export interface ExperienceProject {
+  name: string
+  bullets: string[]
+}
+
 export interface Experience {
   company: string
   role: string
   dateRange: string
   location: string
   bullets: string[]
+  projects?: ExperienceProject[]
 }
 
 export const experiences: Experience[] = [
@@ -12,11 +18,35 @@ export const experiences: Experience[] = [
     role: "Undergraduate Researcher",
     dateRange: "Aug. 2025 – Present",
     location: "Morgantown, WV",
+    bullets: [],
+    projects: [
+      {
+        name: "Conformal Risk Control for LLM Sycophancy",
+        bullets: [
+          "Extended SycEval, an open sycophancy benchmark, into an end-to-end pipeline evaluating 6 LLMs (Llama, Gemma, Phi) on two medical QA datasets using HPC clusters",
+          "Designed a training-free pipeline that filters claims, scores sycophancy risk, and calibrates an acceptance threshold with conformal risk control, without seeing reference answers at test time",
+          "Found that only 2 of 6 models met a 10% risk target, and that the largest reductions came mostly from withheld answers, showing conformal calibration works better as an audit than a fix",
+          "Conducted large-scale experiments (1,000 questions per dataset, 12 parallel SLURM jobs) across MedQuAD and HealthSearchQA datasets on a GPU cluster",
+        ],
+      },
+      {
+        name: "Alzheimer's Disease Prediction from Blood Biomarkers",
+        bullets: [
+          "Built machine learning models that predict Alzheimer's disease status from ADNI blood biomarker data, reaching 86% accuracy with age-stratified cross-validation, and analyzed which biomarkers were the strongest predictors",
+        ],
+      },
+    ],
+  },
+  {
+    company: "WVU Medicine",
+    role: "Artificial Intelligence Intern",
+    dateRange: "May 2026 – Aug. 2026",
+    location: "Morgantown, WV",
     bullets: [
-      "Designed and deployed SycEval, an end-to-end evaluation pipeline benchmarking sycophancy across 6 LLMs (Llama, Gemma, Phi) on two medical QA datasets using HPC clusters",
-      "Implemented a Claim-Level Conformal Prediction framework providing statistically grounded guarantees for suppressing sycophantic model outputs without retraining",
-      "Identified a model-dependent scaling effect where conformal intervention reliably reduces sycophancy in small models but worsens it in certain larger models",
-      "Conducted large-scale experiments (N=1,000 per run, 12 parallel SLURM jobs) across MedQuad and HealthSearchQA datasets on a GPU cluster",
+      "Engineered an automated pharmacy denial analytics system processing 1M+ pharmacy claims, using statistical analysis and association rule mining to surface common denial patterns, quantify denial rates, and prioritize financial risk for future predictive modeling",
+      "Developed an MCP-based AI analytics skill that lets LLM-powered assistants ingest user-uploaded datasets, generate dynamic dashboards, and create interactive visualizations through automated data-analysis workflows",
+      "Prototyped a full-stack ambient AI assistant (React, FastAPI) that records meetings, clinical rounding, and interviews, transcribes long recordings in parallel with Whisper, and uses an LLM to turn them into structured notes",
+      "Built a retrieval-augmented (RAG) AI policy expert that delivers context-aware answers to employee inquiries about organizational AI policy documentation",
     ],
   },
   {

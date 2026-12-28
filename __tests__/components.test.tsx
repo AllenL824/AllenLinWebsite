@@ -23,7 +23,7 @@ describe("Hero", () => {
 describe("About", () => {
   it("renders bio text", () => {
     render(<About />)
-    expect(screen.getByText(/allen/i)).toBeInTheDocument()
+    expect(screen.getByText(/hi! i'm allen/i)).toBeInTheDocument()
   })
 
   it("renders GitHub, LinkedIn, and email links", () => {
@@ -64,7 +64,7 @@ describe("Projects", () => {
   it("renders tech tags for each project", () => {
     render(<Projects />)
     expect(screen.getByText("React")).toBeInTheDocument()
-    expect(screen.getByText("Python")).toBeInTheDocument()
+    expect(screen.getAllByText("Python").length).toBeGreaterThan(0)
   })
 })
 

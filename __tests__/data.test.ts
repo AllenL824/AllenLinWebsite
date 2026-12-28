@@ -26,7 +26,7 @@ describe("projects data", () => {
       expect(typeof p.name).toBe("string")
       expect(typeof p.description).toBe("string")
       expect(Array.isArray(p.tech)).toBe(true)
-      expect(typeof p.github).toBe("string")
+      if (p.github !== undefined) expect(typeof p.github).toBe("string")
     })
   })
 })

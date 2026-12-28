@@ -12,7 +12,7 @@ export default function Hero() {
           Computer Science Student @ West Virginia University
         </h3>
         <p className="text-slate-500 text-lg max-w-xl mx-auto mb-10">
-          I build things for the web and love solving interesting problems.
+          I work on AI systems, from LLM reliability research to tools people use at work.
         </p>
         <div className="flex gap-4 justify-center flex-wrap">
           <a

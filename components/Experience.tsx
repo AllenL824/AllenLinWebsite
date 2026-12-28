@@ -1,5 +1,18 @@
 import { experiences } from "@/data/experience"
 
+function BulletList({ bullets }: { bullets: string[] }) {
+  return (
+    <ul className="space-y-1.5">
+      {bullets.map((bullet, i) => (
+        <li key={i} className="text-slate-400 text-sm flex gap-2">
+          <span className="text-cyan-500 mt-1 shrink-0">▸</span>
+          {bullet}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export default function Experience() {
   return (
     <div className="max-w-4xl mx-auto px-6 py-24">
@@ -21,14 +34,13 @@ export default function Experience() {
                 <span>{exp.company}</span>
                 <span className="text-slate-500"> · {exp.location}</span>
               </p>
-              <ul className="space-y-1.5">
-                {exp.bullets.map((bullet, j) => (
-                  <li key={j} className="text-slate-400 text-sm flex gap-2">
-                    <span className="text-cyan-500 mt-1 shrink-0">▸</span>
-                    {bullet}
-                  </li>
-                ))}
-              </ul>
+              {exp.bullets.length > 0 && <BulletList bullets={exp.bullets} />}
+              {exp.projects?.map((project) => (
+                <div key={project.name} className="mt-4">
+                  <h4 className="text-slate-200 font-medium text-sm mb-2">{project.name}</h4>
+                  <BulletList bullets={project.bullets} />
+                </div>
+              ))}
             </div>
           ))}
         </div>

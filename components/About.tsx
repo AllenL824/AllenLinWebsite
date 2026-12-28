@@ -14,14 +14,16 @@ export default function About() {
             Hi! I&apos;m Allen, a Computer Science student at West Virginia University pursuing a
             B.S. in CS with an emphasis in Artificial Intelligence and a minor in Statistics. I
             maintain a 4.0 GPA and am passionate about building things at the intersection of
-            machine learning research and full-stack software engineering.
+            AI research and full-stack software engineering.
           </p>
           <p className="text-slate-400 leading-relaxed mb-8">
-            I currently do research at WVU&apos;s Machine Intelligence Lab, studying sycophantic
-            behavior in large language models. I&apos;ve also interned as a software engineer at
-            the WV Department of Transportation, modernizing legacy ASP.NET infrastructure, and
-            worked as a lab technician at WVU&apos;s IDEMIA Biometrics Lab. I&apos;m actively
-            looking for summer 2026 internship and research opportunities.
+            I currently do research at WVU&apos;s Machine Intelligence Lab, evaluating whether
+            conformal risk control can guard against sycophancy in large language models. Over summer 2026, as an
+            Artificial Intelligence intern at WVU Medicine, I built an MCP-based analytics tool
+            that lets AI assistants turn uploaded datasets into interactive dashboards, along with
+            pharmacy denial analytics. Before that, I modernized legacy ASP.NET infrastructure as a
+            software engineering intern at the WV Department of Transportation. I&apos;m always
+            excited to take on new research and engineering challenges.
           </p>
           <div className="flex gap-4">
             <a
@@ -54,7 +56,7 @@ export default function About() {
         <div className="shrink-0 mx-auto md:mx-0">
           <div className="relative w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-2 border-cyan-500/30">
             <Image
-              src="/profile.jpg"
+              src="/headshot.jpg"
               alt="Allen Lin"
               fill
               className="object-cover"

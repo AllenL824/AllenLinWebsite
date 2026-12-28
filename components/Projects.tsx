@@ -17,15 +17,17 @@ export default function Projects() {
             <div className="flex items-start justify-between mb-4">
               <h3 className="text-slate-100 font-semibold text-lg">{project.name}</h3>
               <div className="flex gap-3 shrink-0 ml-2">
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-400 hover:text-cyan-400 transition-colors"
-                  aria-label="GitHub"
-                >
-                  <Github size={18} />
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-slate-400 hover:text-cyan-400 transition-colors"
+                    aria-label="GitHub"
+                  >
+                    <Github size={18} />
+                  </a>
+                )}
                 {project.demo && (
                   <a
                     href={project.demo}
