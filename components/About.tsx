@@ -17,8 +17,8 @@ export default function About() {
             AI research and full-stack software engineering.
           </p>
           <p className="text-slate-400 leading-relaxed mb-8">
-            I currently do research at WVU&apos;s Machine Intelligence Lab, evaluating whether
-            conformal risk control can guard against sycophancy in large language models. Over summer 2026, as an
+            I currently do research at WVU&apos;s Machine Intelligence Lab, studying how to
+            make large language models more reliable. Over summer 2026, as an
             Artificial Intelligence intern at WVU Medicine, I built an MCP-based analytics tool
             that lets AI assistants turn uploaded datasets into interactive dashboards, along with
             pharmacy denial analytics. Before that, I modernized legacy ASP.NET infrastructure as a

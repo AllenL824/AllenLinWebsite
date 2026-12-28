@@ -21,12 +21,11 @@ export const experiences: Experience[] = [
     bullets: [],
     projects: [
       {
-        name: "Conformal Risk Control for LLM Sycophancy",
+        name: "LLM Reliability Research",
         bullets: [
-          "Extended SycEval, an open sycophancy benchmark, into an end-to-end pipeline evaluating 6 LLMs (Llama, Gemma, Phi) on two medical QA datasets using HPC clusters",
-          "Designed a training-free pipeline that filters claims, scores sycophancy risk, and calibrates an acceptance threshold with conformal risk control, without seeing reference answers at test time",
-          "Found that only 2 of 6 models met a 10% risk target, and that the largest reductions came mostly from withheld answers, showing conformal calibration works better as an audit than a fix",
-          "Conducted large-scale experiments (1,000 questions per dataset, 12 parallel SLURM jobs) across MedQuAD and HealthSearchQA datasets on a GPU cluster",
+          "Research methods for evaluating and improving the reliability of large language model responses",
+          "Build end-to-end Python evaluation pipelines that run and compare multiple open-weight LLMs",
+          "Run large-scale experiments in parallel on a GPU cluster and analyze the results statistically",
         ],
       },
       {
