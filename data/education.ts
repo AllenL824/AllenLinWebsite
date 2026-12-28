@@ -12,7 +12,7 @@ export const education: EducationEntry = {
   gpa: "4.00 — President's List",
   graduationYear: "Expected May 2028",
   coursework: [
-    "Application of Neural Networks",
+    "Application of Neural Networks (Graduate-Level)",
     "Applied Machine Learning",
     "Analysis of Algorithms",
     "Data Structures & Algorithms",
