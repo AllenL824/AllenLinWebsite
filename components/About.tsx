@@ -1,5 +1,6 @@
 import Image from "next/image"
 import { Github, Linkedin, Mail } from "lucide-react"
+import Featured from "@/components/Featured"
 
 export default function About() {
   return (
@@ -64,6 +65,7 @@ export default function About() {
           </div>
         </div>
       </div>
+      <Featured />
     </div>
   )
 }

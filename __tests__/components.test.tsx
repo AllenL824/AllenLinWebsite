@@ -32,6 +32,14 @@ describe("About", () => {
     expect(screen.getByRole("link", { name: /linkedin/i })).toBeInTheDocument()
     expect(screen.getByRole("link", { name: /email/i })).toBeInTheDocument()
   })
+
+  it("links to the featured WVU article", () => {
+    render(<About />)
+    expect(screen.getByRole("link", { name: /fighting ai biases/i })).toHaveAttribute(
+      "href",
+      "https://media.statler.wvu.edu/news/2026/10/20/wvu-undergraduate-researcher-fighting-ai-biases-and-blindspots"
+    )
+  })
 })
 
 describe("Experience", () => {
